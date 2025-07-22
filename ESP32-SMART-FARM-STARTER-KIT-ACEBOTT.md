@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for the **ACEBOTT** project.
 
-## 📄 Must Read Before Use
+## 📄 Must Read Before Use 
 _Important notes and instructions you should read before starting._
 
 ## 💻 Install Arduino IDE
