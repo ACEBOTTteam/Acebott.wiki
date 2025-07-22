@@ -17,9 +17,9 @@ _Instructions for adding ESP32 board support to Arduino IDE._
 ## 📚 Add Library Files and ESP32 Board
 _Required libraries and board manager setup._
 
-## 🛠️ Assemble the Smart Farm
+## 🛠️ Assemble the Smart Farm Acebott
 _Step-by-step instructions to build and connect the hardware._
 
-## 💡 Program the Smart Farm
+## 💡 Program the Smart Farm Acebott
 _Upload code and run the smart farm using Arduino IDE._
 
