@@ -1,4 +1,4 @@
-# 📘 ACEBOTT Project Wiki
+# 📘 ACEBOTT TUTORIAL
 
 Welcome to the official documentation for the **ACEBOTT** project.
 
@@ -6,6 +6,10 @@ Welcome to the official documentation for the **ACEBOTT** project.
 ## 📂 Install Arduino IDE
 ## 📂 Install CH340 driver
 ## 📂 Install esp32
-## 📂 Add library files and ESP32 board to Arduino ID
+## 📂 Add library files and ESP32 board
 ## 📂 Assemble the smart far
 ## 📂 Program the smart farm
+
+> DDD
+1. DD
+* FF
