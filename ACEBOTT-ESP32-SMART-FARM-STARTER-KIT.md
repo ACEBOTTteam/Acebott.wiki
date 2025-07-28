@@ -14,7 +14,17 @@ _Instructions for adding ESP32 board support to Arduino IDE._
 _Required libraries and board manager setup._
 
 # 🛠️ Assemble ACEBOTT Smart Farm
-_Step-by-step instructions to build and connect the hardware._
+## Rebuild the farm
+_Step 1 Assemble ESP32 Max V1.0 Controller Board_
+Part Lists: 
+* Wooden Board A*1
+* M3*8MM Flat Head Screws*6
+* M3*14MM Dual-pass Copper Pillar*3
+* ESP32 Max V1.0 Controller Board*1
+
+Splicing Diagram:
+
+
 
 # 💡 Program ACEBOTT Smart Farm
 _Upload code and run the smart farm using Arduino IDE._
