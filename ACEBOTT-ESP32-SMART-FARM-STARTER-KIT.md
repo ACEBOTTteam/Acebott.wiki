@@ -1,5 +1,9 @@
-# 📄 Must Read Before Use 
-The ACEBOTT ESP32 Smart Farm Starter Kit is designed for children and teens (ages 8+). This kit aims to provide an in-depth understanding of the ESP32 controller board, various sensors, and circuit components by guiding you through the process of building your own smart farm.
+## 📘 Setup Guide
+- [Must Read Before Use](ACEBOTT---Must-Read-Before-Use)
+- [Install Arduino IDE](ACEBOTT---Install-Arduino-IDE)
+- [Install CH340 Driver](ACEBOTT---Install-CH340-Driver)
+- [Install ESP32 Core](ACEBOTT---Install-ESP32-Core)
+- [Add Library Files and ESP32 Board](ACEBOTT---Add-Library-Files-and-Board)
 
 # 💻 Install Arduino IDE
 _Guide to download and install the Arduino development environment._
