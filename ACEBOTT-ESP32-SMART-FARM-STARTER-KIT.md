@@ -6,9 +6,8 @@ is designed for children and teens (ages 8+). This kit aims to provide an in-dep
 - [Install Arduino IDE](ACEBOTT---Install-Arduino-IDE)
 - [Install CH340 Driver](ACEBOTT---Install-CH340-Driver)
 - [Install ESP32 Core](ACEBOTT---Install-ESP32-Core)
-- [Add Library Files and ESP32 Board](smart-farm---Add-Library-Files-and-Board)
+- [Add Library For Samrt Farm](smart-farm---Add-Library-Files-and-Board)
 
-## 🛠️ Hardware Assembly
-- [Assemble ACEBOTT Smart Farm](ACEBOTT---Assemble-Smart-Farm)
-- [Rebuild the farm](ACEBOTT---Rebuild-the-farm)
-- [Program ACEBOTT Smart Farm](ACEBOTT---Program-Smart-Farm)
+## 🛠️ Hardware Assembly & Program
+- [Assemble ACEBOTT Smart Farm - Arduino IDE](Smart-Farm---Assemble)
+- [Program ACEBOTT Smart Farm - Arduino IDE](Smart-Farm---Program-Arduino)
