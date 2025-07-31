@@ -22,7 +22,6 @@ In this lesson, we light up the LED module connected to the ESP32 board.
 
 ![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/4.png)
 
-![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/5.png)
 
 ---
 
