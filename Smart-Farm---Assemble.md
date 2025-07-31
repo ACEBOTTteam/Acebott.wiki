@@ -7,7 +7,7 @@
 - ESP32 Max V1.0 Controller Board × 1
 
 ### Splicing Diagram:
-![Splicing Diagram](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-3.jpg)
 
 ### Notes:
 - Screw the copper column on the board first, then cover the controller board and tighten the screws.  
@@ -22,7 +22,7 @@
 - The assembled Wooden Board A
 
 ### Splicing Diagram:
-![Splicing Diagram](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-4.jpg)
 
 ### Notes:
 1. Screw step: first by hand to screw the nut, and then tighten.  
@@ -39,7 +39,7 @@
 - The assembled Wooden Board A
 
 ### Splicing Diagram:
-![Splicing Diagram](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-5.jpg)
 
 ### Notes:
 1. The relay module is connected to pin 26.  
@@ -56,7 +56,7 @@
 - The assembled Wooden Board A
 
 ### Splicing Diagram:
-![Splicing Diagram](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-6.jpg)
 
 ### Notes:
 1. Connect the Wooden Boards of B1, B2, B3, and B4 in order.  
@@ -74,7 +74,7 @@
 - F-F 3P Dupont Wire × 1
 
 ### Splicing Diagram:
-![Splicing Diagram](url-ke-gambar)  
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-7.jpg)
 The 3P dupont line needs to be passed through the rectangular hole.
 
 ### Notes:
@@ -92,7 +92,7 @@ The 3P dupont line needs to be passed through the rectangular hole.
 - M2 Nickel-Plated Nuts × 2
 
 #### Splicing Diagram:
-![Splicing Diagram Servo](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-8.jpg)
 
 #### Notes:
 1. The steering gear is assembled against the side of the board D1 with words.  
@@ -111,7 +111,7 @@ The 3P dupont line needs to be passed through the rectangular hole.
 - F-F 3P Dupont Wire × 1
 
 #### Splicing Diagram:
-![Splicing Diagram Buzzer](url-ke-gambar)  
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-9.jpg)
 The 3P dupont line needs to be passed into the rectangular hole in advance.
 
 #### Notes:
@@ -130,7 +130,7 @@ The 3P dupont line needs to be passed into the rectangular hole in advance.
 - Wooden Board D3 × 1
 
 #### Splicing Diagram:
-![Splicing Diagram House](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-10.jpg)
 
 #### Notes:
 1. D1, D2, D3, and D4 are assembled into a room according to the diagram.
@@ -144,7 +144,7 @@ The 3P dupont line needs to be passed into the rectangular hole in advance.
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram Funnel Baffle](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-11.jpg)
 
 #### Notes:
 1. Insert one end of Wooden Board D5 into the small round hole of Wooden Board D1.
@@ -160,7 +160,7 @@ The 3P dupont line needs to be passed into the rectangular hole in advance.
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram Cat Body](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-12.jpg)
 
 #### Notes:
 1. Hold the D5 board in your hand, then insert the other end into the round hole of the D6 board, paying attention to the letters facing inward.  
@@ -174,7 +174,7 @@ The 3P dupont line needs to be passed into the rectangular hole in advance.
 - Trapezium Wooden Board × 4
 
 #### Splicing Diagram:
-![Splicing Diagram Funnel](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-13.jpg)
 
 #### Notes:
 The funnel structure is composed of four trapezoidal boards. Notice that the trapezoidal structure has two raised and two concave edges on the left and right. When installing, make sure the spacing and direction are consistent.
@@ -190,7 +190,7 @@ The funnel structure is composed of four trapezoidal boards. Notice that the tra
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram Cat Nest](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-14.jpg)
 
 #### Notes:
 1. Assemble the D8 first, then assemble the Pet's Home pattern board, and finally embed the funnel into the Wooden Board D8.  
@@ -207,7 +207,7 @@ The funnel structure is composed of four trapezoidal boards. Notice that the tra
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram Arched Door](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-15.jpg)
 
 #### Notes:
 1. Assemble the arch door of the OLED module onto Wooden Board C with the English letters facing outward.  
@@ -227,7 +227,9 @@ The funnel structure is composed of four trapezoidal boards. Notice that the tra
 - Tree board bottom connecting plate × 1
 
 #### Splicing Diagram:
-![Splicing Diagram Tree](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-16.jpg)
+
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-17.jpg)
 
 #### Notes:
 1. Assemble the LED module on the tree board, then vertically connect it according to the bottom connector notch.  
@@ -244,7 +246,7 @@ The funnel structure is composed of four trapezoidal boards. Notice that the tra
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram Color Board](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-18.jpg)
 
 #### Notes:
 1. Insert one end of Wooden Board D5 into the small round hole of Wooden Board D1.
@@ -257,7 +259,7 @@ The funnel structure is composed of four trapezoidal boards. Notice that the tra
 - Motor fixed with round hole Wooden Board × 1
 
 #### Splicing Diagram:
-![Splicing Diagram Motor Fixed](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-19.jpg)
 
 #### Notes:
 The shorter protrusion of the convex motor fixed Wooden Board is connected with the motor fixed Wooden Board with a round hole.
@@ -271,7 +273,7 @@ The shorter protrusion of the convex motor fixed Wooden Board is connected with 
 - The assembled Wooden Board C
 
 ### Splicing Diagram:
-![Splicing Diagram Windmill](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-20.jpg)
 
 ### Notes:
 1. The motor is first assembled into the motor fixed structure, and then the small hole in the middle of the windmill blade is connected with the motor.  
@@ -284,7 +286,9 @@ The shorter protrusion of the convex motor fixed Wooden Board is connected with 
 - Solar Panel × 1
 
 ### Splicing Diagram:
-![Splicing Diagram Solar](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-21.jpg)
+
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-22.jpg)
 
 ### Notes:
 The transparent film on the surface of the solar panel is torn off, and then the double-sided glue on the board is removed. The wire is fixed on the board after passing through the square hole in the middle.
@@ -297,7 +301,8 @@ The transparent film on the surface of the solar panel is torn off, and then the
 - Toggle Switch × 1
 
 ### Splicing Diagram:
-![Splicing Diagram Toggle](url-ke-gambar)
+
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-23.jpg)
 
 ### Notes:
 The wire of the Toggle Switch is passed into the assembled Wooden Board D2 from the outside, and then the wire of the motor and the solar panel is connected according to the wiring diagram.
@@ -313,7 +318,7 @@ The wire of the Toggle Switch is passed into the assembled Wooden Board D2 from 
 - F-F 3P Dupont Wire × 2
 
 ### Splicing Diagram:
-![Splicing Diagram Roof](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-24.jpg)
 
 ### Notes:
 1. Fix the light sensor and PIR Motion Sensor on Wooden Board E1, and then fix them on the roof.  
@@ -334,7 +339,7 @@ The wire of the Toggle Switch is passed into the assembled Wooden Board D2 from 
 - F-F 3P Dupont Wire × 2
 
 #### Splicing Diagram:
-![Splicing Diagram Moisture](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-25.jpg)
 
 #### Notes:
 1. Use the middle partition as a reference point. Assemble the cylindrical pad wood, sensor hardware, and sensors; then secure with screws and tighten the nuts.  
@@ -351,7 +356,9 @@ The wire of the Toggle Switch is passed into the assembled Wooden Board D2 from 
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram Sink](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-26.jpg)
+
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-27.jpg)
 
 #### Notes:
 Place the square plastic sink first, then insert the sensor module into Wooden Board C — the water level sensor goes in front, the soil moisture sensor in back.
@@ -370,7 +377,9 @@ Place the square plastic sink first, then insert the sensor module into Wooden B
 - F-F 3P Dupont Wire × 1
 
 #### Splicing Diagram:
-![Splicing Diagram RGB](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-28.jpg)
+
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-29.jpg)
 
 #### Notes:
 After removing the backing from the RGB strip, stick it on the fixed wood. Make sure the strip's wire outlet is aligned with the wood hole.
@@ -385,7 +394,7 @@ After removing the backing from the RGB strip, stick it on the fixed wood. Make 
 - The assembled Wooden Board C
 
 #### Splicing Diagram:
-![Splicing Diagram RGB Mount](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-30.jpg)
 
 #### Notes:
 1. Pass the RGB strip wire through the DHT11 board hole. Fix both boards together and then mount to Wooden Board C.  
@@ -401,7 +410,8 @@ After removing the backing from the RGB strip, stick it on the fixed wood. Make 
 - The assembled middle partition plate
 
 #### Splicing Diagram:
-![Splicing Diagram Pump](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-33.jpg)
+
 
 #### Notes:
 The pump is placed in one tank (beside the water level sensor), with the outlet pipe going through the divider into the other tank.
@@ -414,7 +424,7 @@ The pump is placed in one tank (beside the water level sensor), with the outlet 
 - The assembled Wooden Board C
 
 ### Splicing Diagram:
-![Splicing Diagram Fence](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-32.jpg)
 
 ### Notes:
 Place the plastic sink first, then install the sensor module as in previous steps, with the water level sensor in front and moisture sensor in back.
@@ -429,7 +439,7 @@ Place the plastic sink first, then install the sensor module as in previous step
 - The assembled base
 
 ### Splicing Diagram:
-![Splicing Diagram Wiring](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-34.jpg)
 
 ### Notes:
 1. Connect the red wire of the pump to the NO port on the relay.  
@@ -445,9 +455,11 @@ Place the plastic sink first, then install the sensor module as in previous step
 - The assembled upper and lower structure whole
 
 ### Splicing Diagram:
-![Splicing Diagram Lock](url-ke-gambar)
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-35.jpg)
 
 ## Step 19: Wiring Diagram
+
+![](https://github.com/ACEBOTTteam/Acebott/blob/main/ACEBOTT-ESP32-SMART-FARM-STARTER-KIT/Image/as-37.jpg)
 
 ### Notes:
 1. Dupont lines are blue, red, and black. The blue thread is connected to the S pin, the red thread to the V pin, and the black thread to the G pin.  
